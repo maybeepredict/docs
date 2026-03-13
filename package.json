@@ -1,0 +1,12 @@
+{
+  "name": "my-docs",
+  "private": true,
+  "scripts": {
+    "dev": "mint dev --port 3005",
+    "build": "mint build",
+    "broken-links": "mint broken-links"
+  },
+  "devDependencies": {
+    "mint": "latest"
+  }
+}

@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# AI agents & tools
+.claude/
+.agents/
+.cursor/
+.windsurf/
+.codeium/
+.copilot/
+.aider*
+.continue/
+AGENTS.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OS
+*.log
+*.tmp
+*.bak
+
+# Env & secrets
+.env
+.env.*

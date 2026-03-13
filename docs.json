@@ -1,0 +1,51 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Maybee Predict",
+  "description": "The social layer of forecasting — creators and audiences compete on real-world outcomes.",
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#16A34A",
+    "light": "#07C983",
+    "dark": "#15803D"
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Join Whitelist",
+      "href": "https://join.maybeepredict.io/"
+    }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": [
+          "introduction",
+          "how-it-works"
+        ]
+      },
+      {
+        "group": "Product",
+        "pages": [
+          "problem-solution/overview",
+          "product/overview",
+          "use-cases"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "glossary",
+          "faq",
+          "disclaimer",
+          "get-started"
+        ]
+      }
+    ]
+  }
+}
