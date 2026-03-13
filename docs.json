@@ -20,6 +20,13 @@
       "href": "https://join.maybeepredict.io/"
     }
   },
+  "domain": "docs.maybeepredict.io",
+  "footer": {
+    "socials": {
+      "x": "https://x.com/maybeepredict",
+      "discord": "https://discord.com/invite/7E7Q7cq459"
+    }
+  },
   "navigation": {
     "groups": [
       {
